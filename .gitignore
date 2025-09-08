@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+
+# OS/macOS
+.DS_Store
+Thumbs.db
+
+# Data/Outputs
+*.pdf
+*.webpdf
+*.csv
+weather_keys.txt
+Мониторы/
+
+# IDEs
+.idea/
+.vscode/
